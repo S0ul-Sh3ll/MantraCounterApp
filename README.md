@@ -1,6 +1,8 @@
 # MantraCounterApp
 An offline japa counter for Android — swipe a mala, tap, or let a timer count for you. Daily logs, Custom background image, plain-text backups and more features. No network permission or any other except only one for vibration. 
 
+<a href="https://play.google.com/store/apps/details?id=com.starborn.mantracounter"><img alt="Get it on Google Play" src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" height="80"></a>
+
 **[Download the latest APK →](../../releases/latest)**
 
 ---
