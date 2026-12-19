@@ -1,9 +1,35 @@
-# MantraCounterApp
-An offline japa counter for Android — swipe a mala, tap, or let a timer count for you. Daily logs, Custom background image, plain-text backups and more features. No network permission or any other except only one for vibration. 
+<div align="center">
+
+<img src="docs/icon.png" width="120" alt="Mantra Counter icon">
+
+# Mantra Counter
+
+### Japa, counted your way. Fully offline.
+
+An offline japa counter for Android. Swipe a mala, tap, or let a timer count for you. Daily logs, a custom background photo per mantra, plain-text backups and more. The only permission it asks for is vibration.
+
+![Android 8.0+](https://img.shields.io/badge/Android-8.0%2B-3ddc84?logo=android&logoColor=white)
+![Offline](https://img.shields.io/badge/network-none-c2410c)
+![No ads](https://img.shields.io/badge/ads-none-f59e0b)
+![Price](https://img.shields.io/badge/price-free-22834a)
+![License](https://img.shields.io/badge/license-GPLv3-8a3ffc)
+![Made with Jetpack Compose](https://img.shields.io/badge/made_with-Jetpack_Compose-4285f4?logo=jetpackcompose&logoColor=white)
 
 <a href="https://play.google.com/store/apps/details?id=com.starborn.mantracounter"><img alt="Get it on Google Play" src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" height="80"></a>
 
-**[Download the latest APK →](../../releases/latest)**
+**[or download the latest APK](../../releases/latest)**
+
+<img src="docs/screenshots/bead.jpg" width="23%" alt="Bead strand: swipe down to count">&nbsp;
+<img src="docs/screenshots/tap.jpg" width="23%" alt="Tap mode: the whole screen counts">&nbsp;
+<img src="docs/screenshots/timer.jpg" width="23%" alt="Timer mode with interval and bell">&nbsp;
+<img src="docs/screenshots/modes.jpg" width="23%" alt="Pick how to count each session">
+
+<img src="docs/screenshots/list.jpg" width="23%" alt="Your mantras with background photos">&nbsp;
+<img src="docs/screenshots/new.jpg" width="23%" alt="New japa: mala size, targets, photo and colour">&nbsp;
+<img src="docs/screenshots/stats.jpg" width="23%" alt="Stats and this week's chart">&nbsp;
+<img src="docs/screenshots/settings.jpg" width="23%" alt="Settings and plain-text backup">
+
+</div>
 
 ---
 
@@ -42,6 +68,8 @@ counts live on your phone and go nowhere unless you export them yourself.
 
 ## Installing
 
+The easiest way is [Google Play](https://play.google.com/store/apps/details?id=com.starborn.mantracounter), which also keeps the app updated. To sideload the APK instead:
+
 Android will warn you about installing outside the Play Store — that is expected for any app
 distributed this way.
 
@@ -73,7 +101,3 @@ it, whether modified or not, you must release your source under the same licence
 
 The name "Mantra Counter", the icon and the app's artwork are not covered by this licence. Please
 use your own if you publish a fork.
-
-### Screenshots:
-<img width="1800" height="1290" alt="screenshots" src="https://github.com/user-attachments/assets/6c121521-c632-43e1-95bf-d11e54c96920" />
-
